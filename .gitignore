@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Workbench files
+_workbench/
+AIPM Portfolio Workbench/
+*.mp4
+*.mov
