@@ -227,3 +227,6 @@ _workbench/
 AIPM Portfolio Workbench/
 *.mp4
 *.mov
+
+# VS Code local settings
+.vscode/
