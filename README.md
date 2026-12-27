@@ -16,6 +16,7 @@ A 10-week build-in-public series shipping **one working AI product, script, or a
 | [Day 08](./day-08-zero-shot-vs-few-shot) | Phase 2: Structured Outputs & Hero v1 | Zero-Shot vs. Few-Shot Policy Routing Benchmark | Python, Pydantic v2, Rich, `google-genai` |
 | [Day 09](./day-09-cot-vs-direct) | Phase 2: Structured Outputs & Hero v1 | Chain-of-Thought vs. Direct Prompting Benchmark | Python, Pydantic v2, Rich, `google-genai` |
 | [Day 10](./day-10-hero-triage-engine) | Phase 2: Structured Outputs & Hero v1 | Hero Product v1: AI Customer Ticket Triage Engine | Python, Streamlit, Pydantic v2, Ollama, `google-genai` |
+| [Day 11](./day-11-naive-rag-from-scratch) | Phase 3: RAG & Knowledge Grounding | Naive RAG from Scratch (Embeddings, Cosine Sim & Strict Grounding) | Python, NumPy, Pydantic v2, Rich, `google-genai` |
 
 ## Quick Setup
 1. Clone the repo and navigate into any day's folder.
